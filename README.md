@@ -4,7 +4,7 @@ Repository lưu trữ tài liệu và hình ảnh cho **Debugging Refresher - Co
 
 ## Cấu trúc thư mục
 
-- `1796349344525_558045704436238112_3089537030616167550_9369ac06f26e87c9102f8bdc8b2c1541.jpg`
+- `IMG101.jpg`
 
 ## Clone repository
 
